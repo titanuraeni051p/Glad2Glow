@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Glad2Glow</title>
+<meta charset="UTH-8">
+<meta name="viewport"content="width=device-width,initial-scale=1">
+
+<style>
+* {box-sizing: border-box;}
+
+body {
+	font-family: Arial;
+	margin: 0;
+}
+
+header {
+	padding: 60px;
+	text-align: center;
+	background: #FFB6C1;
+	color: white;
+}
+
+.navbar {
+	display: flex;
+	background-color: #D96C8A;
+}
+
+.navbar a {
+	color: white;
+	padding: 14px 20px;
+	text-decoration: none;
+	text-align: center;
+}
+
+.navbar a:hover {
+	background-color: #FFDCE6;
+	color: #B84C6B;
+}
+
+.container {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.kiri {
+	width: 25%;
+	background-color: #ffffff;
+	padding: 20px;
+}
+
+.kanan{
+	flex: 25%;
+	background-color: #ffffff;
+	padding: 20px;
+}
+
+.main {
+	width: 50%;
+	background-color: white;
+	padding: 20px;
+}
+
+.fakeimg {
+	background-color: #FFE4EC;
+	width: 100%;
+	padding: 20px;
+	color: #C06C84;
+	text-align: center;
+	line-height: 200px;
+	font-weight: bold;
+}
+
+footer {
+	padding: 20px;
+	text-align: center;
+	background: #FFD6E0;
+}
+
+@media screen and (
+	max-width: 700px) {
+	.container,
+	.navbar {
+		flex-direction: column;
+	}
+}
+</style>
+</head>
+<body>
+<header>
+	<h1>Glad2Glow</h1>
+	<p>mencerahkan <b>murah</b>meriah</p>
+</header>
+
+<!-- NAVBAR -->
+<div class="navbar">
+	<a href="#">Home</a>
+	<a href="#">Profile</a>
+	<a href="#">Sales</a>
+	<a href="#">Promo</a>
+</div>
+
+<!-- CONTAINER -->
+<div class="container">
+
+	<!-- KIRI -->
+	<div class="kiri">
+		<h2>Tentang</h2>
+		<h5>Glad2Glow</h5>
+
+		<img src="skincare.jpg" alt="header" style="max-width: 100%; height: 20%">
+		
+</div>
+	<!-- KONTEN UTAMA -->
+	<div class="main">
+		<h2>Sunscreen</h2>
+		<h5>Bandung,26 April 2026</h5>
+       
+       <img src="suncreen.jpg" alt="header" style="max-width: 100%; height: 30%">
+		
+
+		<p>Sunscreen bisa melindungi kulit dari paparan sinar matahari terutama sinar UV</p>
+		 <br>
+
+		   <h2>Acne Treatment</h2>
+		   <h5>Bandung, 26 April 2026</h5>
+
+		   <img src="acne.jpg" alt="header" style="max-width: 100%; height: 30%">
+
+		   <p>Acne Treatment itu biasanya produk skincare untuk membantuk mengatasi jerawat yang meradang,kemerahan, dan mengontrol minyak pada wajah</p>
+
+		</div>
+
+		<!-- KANAN -->
+	<div class="kanan">
+		<h2>Tentang</h2>
+		<h5>Glad2Glow</h5>
+
+		<img src="facial.jpg" alt="header" style="max-width: 100%; height: 20%">
+		
+</div>
+
+	</div>
+
+	<!-- FOOTER -->
+	<footer>
+	   &copy;2026.Glad2Glow. All Right Reserved.
+	</footer>
+</body>
+</html>
